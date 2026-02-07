@@ -1,0 +1,110 @@
+@import 'https://fonts.googleapis.com/css2?family=Asap:wdth,wght@75..125,100..900&display=swap';
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin:0
+}
+
+* {
+    margin:0;
+    padding:0;
+    font:inherit;
+}
+
+body{
+    min-height:100svh;
+    line-height:1.5;
+    margin:0 auto;
+    background-color: hsl(60, 5%, 95%);
+    color:hsl(30, 0%, 15%);
+}
+
+.logo{
+    font-family: "Asap", sans-serif;
+    font-optical-sizing: auto;
+    font-size:3rem;
+    font-weight:900;
+    text-align:center;
+    color:hsl(30, 0%, 23%);
+    user-select: none;
+}
+
+.container {
+    margin:1rem 4rem;
+    font-size:2rem;
+    display:flex;
+    flex-direction: column;
+    align-items:center;
+    align-content: center;
+    justify-content:center;
+    height:100svh;
+    
+}
+
+.word{
+    animation: 0.5s ease appear;
+    display:inline-block;
+    margin-right:0.2rem;
+}
+
+@keyframes appear{
+    from {
+        font-weight:900;
+        opacity:0.5;
+        transform: translateX(0.5rem);
+    }
+    to {
+        font-weight:400;
+        opacity:1;
+        transform: translateX(0);
+    }
+}
+
+.prompt-box{
+    font-size:1rem;
+    font-family: "Asap", sans-serif;
+    font-weight: 500;
+    background-color:hsl(0,0%,96%);
+    min-height:6rem;
+    border-radius:0.5rem;
+    margin:1rem 0;
+    padding:1rem;
+    box-shadow: 
+    0 0 2px white inset,
+    0 1px 6px hsla(0,0%,0%,0.3),
+    0 3px 12px hsla(0,0%,0%,0.1);
+    width:100%;
+}
+
+::selection {
+    background:hsl(21,100%,42%);
+    color:white;
+}
+
+.button {
+    font-weight:900;
+    font-family: "Asap", sans-serif;
+    font-size:1rem;
+    letter-spacing: 0.2rem;
+    display:block;
+    padding:0.5rem 2rem;
+    background-color: hsl(21, 0%, 20%);
+    color:white;
+    text-decoration: none;
+    border-radius:50px;
+    text-align:center;
+    transition: 
+    letter-spacing 0.2s, 
+    background-color 0.2s;
+}
+.button:hover{
+    letter-spacing:0.3rem;
+    background-color: hsl(21, 100%, 42%);
+    color:white;
+    transition: 
+    letter-spacing 0.5s,
+    background-color 0.5s,
+}
+.button:active{
+    background-color: hsl(21,100%,60%);
+}
