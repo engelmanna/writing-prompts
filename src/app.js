@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded",async (e)=>{
     const btn = document.querySelector('.button');
 
     btn.addEventListener("click",async (e)=>{
+        e.preventDefault();
         const prompt = getRandomPrompt();
         promptbox.innerHTML = '';
         let strArray = prompt.split(' ');
